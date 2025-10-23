@@ -1,0 +1,40 @@
+.auth-page {
+  min-height: 100vh;
+  background-color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 0;
+}
+
+.auth-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.auth-logo {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.auth-logo-text {
+  font-size: 30px;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+.auth-form-container {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 24px 0;
+  }
+  
+  .auth-container {
+    padding: 0 16px;
+  }
+}
