@@ -30,7 +30,7 @@ const Navbar = () => {
         {/* Logo */}
         <div className="flex items-center">
           <Link to="/" className="navbar-logo">
-            ServiceMarket
+            Skill Circle
           </Link>
         </div>
 

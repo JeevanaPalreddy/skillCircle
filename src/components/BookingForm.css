@@ -35,8 +35,8 @@
 
 .booking-form-input:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
 }
 
 .booking-form-select {
@@ -50,8 +50,8 @@
 
 .booking-form-select:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
 }
 
 .booking-form-textarea {
@@ -66,8 +66,8 @@
 
 .booking-form-textarea:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
 }
 
 .booking-form-input-group {
@@ -110,12 +110,12 @@
 .booking-form-price-value {
   font-size: 20px;
   font-weight: bold;
-  color: #3b82f6;
+  color: #ea580c;
 }
 
 .booking-form-submit {
   width: 100%;
-  background-color: #3b82f6;
+  background-color: #ea580c;
   color: white;
   padding: 12px;
   border: none;
@@ -127,7 +127,7 @@
 }
 
 .booking-form-submit:hover:not(:disabled) {
-  background-color: #2563eb;
+  background-color: #c2410c;
 }
 
 .booking-form-submit:disabled {

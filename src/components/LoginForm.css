@@ -57,8 +57,8 @@
 
 .login-form-input:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
 }
 
 .login-form-input-group {
@@ -106,7 +106,7 @@
   width: 16px;
   height: 16px;
   margin-right: 8px;
-  accent-color: #3b82f6;
+  accent-color: #ea580c;
 }
 
 .login-form-checkbox-label {
@@ -117,17 +117,17 @@
 .login-form-forgot-link {
   font-size: 14px;
   font-weight: 500;
-  color: #3b82f6;
+  color: #ea580c;
   text-decoration: none;
 }
 
 .login-form-forgot-link:hover {
-  color: #2563eb;
+  color: #c2410c;
 }
 
 .login-form-submit {
   width: 100%;
-  background-color: #3b82f6;
+  background-color: #ea580c;
   color: white;
   padding: 12px;
   border: none;
@@ -139,7 +139,7 @@
 }
 
 .login-form-submit:hover:not(:disabled) {
-  background-color: #2563eb;
+  background-color: #c2410c;
 }
 
 .login-form-submit:disabled {
@@ -159,12 +159,12 @@
 
 .login-form-footer-link {
   font-weight: 500;
-  color: #3b82f6;
+  color: #ea580c;
   text-decoration: none;
 }
 
 .login-form-footer-link:hover {
-  color: #2563eb;
+  color: #c2410c;
 }
 
 @media (max-width: 480px) {

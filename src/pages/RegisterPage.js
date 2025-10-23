@@ -26,7 +26,7 @@ const RegisterPage = () => {
       <div className="auth-container">
         <div className="auth-logo">
           <div className="auth-logo-text">
-            ServiceMarket
+            Skill Circle
           </div>
         </div>
 

@@ -88,10 +88,10 @@ const HomePage = () => {
       <div className="hero-section">
         <div className="hero-container">
           <h1 className="hero-title">
-            Find the Perfect Service
+            Skill Circle
           </h1>
           <p className="hero-subtitle">
-            Connect with skilled professionals for all your needs
+            Share skills build future
           </p>
           {!isAuthenticated && (
             <div className="hero-buttons">

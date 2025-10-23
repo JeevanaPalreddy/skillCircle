@@ -1,6 +1,6 @@
 .auth-page {
   min-height: 100vh;
-  background-color: #f9fafb;
+  background-color: #fef7ed;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -21,7 +21,7 @@
 .auth-logo-text {
   font-size: 30px;
   font-weight: bold;
-  color: #3b82f6;
+  color: #ea580c;
 }
 
 .auth-form-container {

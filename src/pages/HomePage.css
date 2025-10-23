@@ -1,10 +1,10 @@
 .homepage {
   min-height: 100vh;
-  background-color: #f9fafb;
+  background-color: #fef7ed;
 }
 
 .hero-section {
-  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
   color: white;
   padding: 80px 0;
 }
@@ -26,7 +26,7 @@
 .hero-subtitle {
   font-size: 24px;
   margin-bottom: 32px;
-  color: #bfdbfe;
+  color: #fed7aa;
   line-height: 1.4;
 }
 
@@ -39,7 +39,7 @@
 
 .hero-button-primary {
   background-color: white;
-  color: #3b82f6;
+  color: #ea580c;
   padding: 12px 32px;
   border-radius: 8px;
   font-weight: 600;
@@ -48,7 +48,7 @@
 }
 
 .hero-button-primary:hover {
-  background-color: #f3f4f6;
+  background-color: #fef7ed;
 }
 
 .hero-button-secondary {
@@ -63,7 +63,7 @@
 
 .hero-button-secondary:hover {
   background-color: white;
-  color: #3b82f6;
+  color: #ea580c;
 }
 
 .search-section {
@@ -101,8 +101,8 @@
 
 .search-input:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
 }
 
 .search-icon {
@@ -126,8 +126,8 @@
 
 .search-select:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
 }
 
 .search-price-group {
@@ -145,8 +145,8 @@
 
 .search-price-input:focus {
   outline: none;
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: #ea580c;
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
 }
 
 .search-clear-button {
@@ -163,7 +163,7 @@
 }
 
 .search-clear-button:hover {
-  background-color: #f9fafb;
+  background-color: #fef7ed;
 }
 
 .search-clear-icon {
@@ -227,7 +227,7 @@
 }
 
 .services-empty-button {
-  background-color: #3b82f6;
+  background-color: #ea580c;
   color: white;
   padding: 8px 24px;
   border-radius: 6px;
@@ -237,7 +237,7 @@
 }
 
 .services-empty-button:hover {
-  background-color: #2563eb;
+  background-color: #c2410c;
 }
 
 .loading-grid {
